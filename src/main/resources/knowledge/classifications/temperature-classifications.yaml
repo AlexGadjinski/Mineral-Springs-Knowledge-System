@@ -1,0 +1,35 @@
+cold:
+  name: Студени води
+  minTemperature: 0
+  maxTemperature: 19
+  unit: celsius
+  description: >
+    Минерални води с температура под 20°C. Използват се основно за питейно
+    лечение и студени обливания.
+
+hypothermal:
+  name: Хипотермални води
+  minTemperature: 20
+  maxTemperature: 36
+  unit: celsius
+  description: >
+    Води с температура между 20°C и 36°C. Подходящи за продължителни вани и
+    рехабилитационни процедури.
+
+thermal:
+  name: Термални води
+  minTemperature: 37
+  maxTemperature: 59
+  unit: celsius
+  description: >
+    Топли минерални води (37–59°C). Най-често използвани в балнеолечението
+    за отпускане на мускулите и облекчаване на ставни болки.
+
+hyperthermal:
+  name: Хипертермални води
+  minTemperature: 60
+  maxTemperature: 100
+  unit: celsius
+  description: >
+    Горещи минерални води с температура над 60°C. Обикновено се охлаждат преди
+    употреба и се използват за специфични терапевтични цели.

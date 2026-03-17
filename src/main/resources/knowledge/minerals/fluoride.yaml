@@ -1,0 +1,8 @@
+id: fluoride
+name: флуор
+chemicalSymbol: F
+description: >
+  Флуорът е микроелемент, който укрепва зъбния емайл и костната тъкан.
+  Той спомага за превенция на кариеси и подобрява минерализацията на костите.
+treatsDiseases:
+  - dental-bone-health
