@@ -1,5 +1,6 @@
 package app.service;
 
+import app.exception.ResourceNotFoundException;
 import app.model.spring.MineralSpring;
 import app.repository.MineralSpringRepository;
 import lombok.RequiredArgsConstructor;
@@ -18,6 +19,6 @@ public class MineralSpringService {
 
     public MineralSpring getMineralSpringById(String mineralSpringId) {
         return mineralSpringRepository.findById(mineralSpringId)
-                .orElseThrow(() -> new IllegalArgumentException("Mineral spring with id [%s] does not exist.".formatted(mineralSpringId)));
+                .orElseThrow(() -> new ResourceNotFoundException("Mineral spring with id [%s] does not exist.".formatted(mineralSpringId)));
     }
 }

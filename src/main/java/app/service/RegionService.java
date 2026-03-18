@@ -1,5 +1,6 @@
 package app.service;
 
+import app.exception.ResourceNotFoundException;
 import app.model.region.Region;
 import app.repository.RegionRepository;
 import lombok.RequiredArgsConstructor;
@@ -18,6 +19,6 @@ public class RegionService {
 
     public Region getRegionById(String regionId) {
         return regionRepository.findById(regionId)
-                .orElseThrow(() -> new IllegalArgumentException("Region with id [%s] does not exist.".formatted(regionId)));
+                .orElseThrow(() -> new ResourceNotFoundException("Region with id [%s] does not exist.".formatted(regionId)));
     }
 }

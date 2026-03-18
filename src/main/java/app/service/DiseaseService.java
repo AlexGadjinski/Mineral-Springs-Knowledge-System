@@ -1,5 +1,6 @@
 package app.service;
 
+import app.exception.ResourceNotFoundException;
 import app.model.disease.Disease;
 import app.repository.DiseaseRepository;
 import lombok.RequiredArgsConstructor;
@@ -18,6 +19,6 @@ public class DiseaseService {
 
     public Disease getDiseaseById(String diseaseId) {
         return diseaseRepository.findById(diseaseId)
-                .orElseThrow(() -> new IllegalArgumentException("Disease with id [%s] does not exist.".formatted(diseaseId)));
+                .orElseThrow(() -> new ResourceNotFoundException("Disease with id [%s] does not exist.".formatted(diseaseId)));
     }
 }
