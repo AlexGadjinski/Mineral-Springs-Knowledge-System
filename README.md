@@ -73,8 +73,8 @@ Send a **GET request** to `/api/v1/recommendations` with any combination of the 
 | `regionId` | string | ID of a region (e.g. `rila-pirin`)               |
 | `minTemperature` | integer | Minimum desired water temperature (°C)           |
 | `maxTemperature` | integer | Maximum desired water temperature (°C)           |
-| `minMineralization` | number | Minimum mineralisation (g/l)               |
-| `maxMineralization` | number | Maximum mineralisation (g/l)               |
+| `minMineralization` | double | Minimum mineralisation (g/l)               |
+| `maxMineralization` | double | Maximum mineralisation (g/l)               |
 
 All parameters are **optional** — the inference engine will only apply the criteria that are present in the request.
 
